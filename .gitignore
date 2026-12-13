@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+data/raw/
+data/processed/
+outputs/checkpoints/
+outputs/predictions/
+
+.ipynb_checkpoints/
+.DS_Store
